@@ -29,12 +29,16 @@ The following files are required in the working directory:
 
 ![IMG_4996](https://github.com/user-attachments/assets/f91d4458-d0cd-4076-8f45-11d4c65dd63a)
 
-3. Install dependencies:
+## Install and run
+
+Use a fresh virtual environment on a desktop with a webcam. LiveDetect uses `cv2.imshow` to display the video feed, so it needs the desktop build of OpenCV.
 
 ```bash
-pip install opencv-python-headless numpy matplotlib
+python -m pip install opencv-python numpy matplotlib
 ```
-## run the script :
-```
+
+From the project directory, run the detector and press **Esc** in the video window to quit.
+
+```bash
 python main.py
 ```
