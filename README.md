@@ -31,10 +31,10 @@ The following files are required in the working directory:
 
 ## Install and run
 
-Use a fresh virtual environment on a desktop with a webcam. LiveDetect uses `cv2.imshow` to display the video feed, so it needs the desktop build of OpenCV.
+Use a fresh virtual environment on a desktop with a webcam. LiveDetect needs OpenCV 4.x to load the TensorFlow model with `cv2.dnn.readNetFromTensorflow` and the desktop build to display video with `cv2.imshow`.
 
 ```bash
-python -m pip install opencv-python numpy matplotlib
+python -m pip install "opencv-python>=4,<5" numpy matplotlib
 ```
 
 From the project directory, run the detector and press **Esc** in the video window to quit.
